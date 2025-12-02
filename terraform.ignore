@@ -1,6 +1,0 @@
-*.pem
-*.backup
-*.lock.hcl
-*.tfstate
-*.tfstate.backup
-LICENSE.txt
